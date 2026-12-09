@@ -62,7 +62,7 @@ class DataFactoryTest extends \rdfInterface\tests\DataFactoryInterfaceTest {
 
         try {
             DF::importTerm(new TestUnsupportedTerm());
-            $this->assertTrue(false);
+            $this->fail();
         } catch (RdfException) {
             
         }
@@ -74,7 +74,7 @@ class DataFactoryTest extends \rdfInterface\tests\DataFactoryInterfaceTest {
         $qt = new TestUnsupportedTerm();
         try {
             self::$df::quad($qt, $nn, $qt);
-            $this->assertTrue(false);
+            $this->fail();
         } catch (RdfException) {
             $this->assertTrue(true);
         }
