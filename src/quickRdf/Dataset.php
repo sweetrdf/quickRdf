@@ -543,6 +543,7 @@ class Dataset implements DatasetInterface {
                     yield $i;
                 }
             }
+        /** @phpstan-ignore instanceof.alwaysTrue */
         } elseif ($offset instanceof QuadIteratorInterface || $offset instanceof QuadIteratorAggregateInterface) {
             $tmp = clone $this->quads;
             foreach ($offset as $i) {
