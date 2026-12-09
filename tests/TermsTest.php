@@ -41,14 +41,14 @@ class TermsTest extends \rdfInterface\tests\TermsInterfaceTest {
         $l = self::$df::literal('foo');
         try {
             $l->getValue(-100);
-            $this->assertTrue(false);
+            $this->fail();
         } catch (BadMethodCallException) {
             
         }
 
         try {
             new Literal('foo');
-            $this->assertTrue(false);
+            $this->fail();
         } catch (RdfException $ex) {
             
         }
